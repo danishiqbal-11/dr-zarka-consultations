@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Book secure online consultations with Dr. Zarka." />
+  <title>Dr. Zarka | Online Consultation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="profile.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="CareConnect home">
+      <span class="brand-mark" aria-hidden="true">+</span>
+      <span>Care<span>Connect</span></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#faq">FAQs</a>
+    </nav>
+    <div class="header-actions">
+      <button class="text-button" id="doctorLogin">Doctor login</button>
+      <a class="button button-small" href="#booking">Book appointment</a>
+    </div>
+    <button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="home">
+    <section class="hero shell">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> Compassionate care, wherever you are</div>
+        <h1>Your health deserves <em>time & attention.</em></h1>
+        <p>Consult with <span data-doctor-name>Dr. Zarka</span> from the comfort of your home. Thoughtful, unhurried care—just one click away.</p>
+        <div class="hero-actions">
+          <a class="button" href="#booking">Book a consultation <span>→</span></a>
+          <a class="play-link" href="#how-it-works"><span>▶</span> How it works</a>
+        </div>
+        <div class="trust-row">
+          <div class="avatars" aria-hidden="true"><span>AK</span><span>RS</span><span>MJ</span></div>
+          <div><strong>500+ happy patients</strong><small>Trusted care, every day</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait-card">
+          <div class="soft-shape"></div>
+          <div class="doctor-illustration" aria-label="Illustration of Dr. Zarka">
+            <div class="hair"></div><div class="face"></div><div class="neck"></div>
+            <div class="coat"><span class="stethoscope"></span></div>
+          </div>
+          <div class="availability-pill"><i></i><span><strong>Available today</strong><small>Next slot at 4:30 PM</small></span></div>
+          <div class="rating-card"><span>★</span><strong>4.9</strong><small>Patient rating</small></div>
+        </div>
+        <div class="scribble" aria-hidden="true">⌁</div>
+      </div>
+    </section>
+
+    <section class="credentials" aria-label="Doctor credentials">
+      <div><strong>12+</strong><span>Years of experience</span></div>
+      <div><strong>2,000+</strong><span>Consultations</span></div>
+      <div><strong>30 min</strong><span>Dedicated to you</span></div>
+      <div><strong>100%</strong><span>Private & secure</span></div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="shell">
+        <div class="section-heading">
+          <div><span class="kicker">BOOK AN APPOINTMENT</span><h2>Choose a time that works for you.</h2></div>
+          <p>Select an available slot. You’ll receive confirmation and a secure video link by email.</p>
+        </div>
+        <div class="booking-grid">
+          <div class="calendar-card">
+            <div class="calendar-top">
+              <button id="prevWeek" aria-label="Previous week">←</button>
+              <strong id="monthLabel">June 2026</strong>
+              <button id="nextWeek" aria-label="Next week">→</button>
+            </div>
+            <div class="date-strip" id="dateStrip"></div>
+            <div class="time-heading"><span>Available times</span><small>Asia / Kolkata (IST)</small></div>
+            <div class="slots" id="slots"></div>
+            <p class="slot-note"><span>●</span> All times shown in your local timezone</p>
+          </div>
+          <aside class="summary-card">
+            <div class="doctor-mini"><div class="mini-avatar" id="doctorInitials">DZ</div><div><strong data-doctor-name>Dr. Zarka</strong><span id="doctorCredentials">General Physician · MBBS</span><small><i></i> Online consultation</small></div></div>
+            <hr>
+            <div class="summary-line"><span>Consultation</span><strong>30 minutes</strong></div>
+            <div class="summary-line"><span>Date</span><strong id="summaryDate">Select a date</strong></div>
+            <div class="summary-line"><span>Time</span><strong id="summaryTime">Select a time</strong></div>
+            <div class="platform-picker">
+              <span>Video call via</span>
+              <div><button class="platform active" data-platform="Zoom">◉ Zoom</button><button class="platform" data-platform="Skype">S Skype</button></div>
+            </div>
+            <hr>
+            <div class="price-line"><span>Consultation fee</span><strong id="consultationFee">₹800</strong></div>
+            <button class="button button-full" id="continueButton" disabled>Continue to details <span>→</span></button>
+            <small class="secure-note">🔒 Secure booking & payment</small>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="about shell" id="about">
+      <div><span class="kicker">MEET YOUR DOCTOR</span><h2>Care that listens first.</h2></div>
+      <p id="doctorBio">Dr. Zarka believes good healthcare begins with a real conversation. Every consultation is unrushed, practical, and focused on helping you feel heard and well.</p>
+    </section>
+
+    <section class="steps shell" id="how-it-works">
+      <span class="kicker">SIMPLE & SECURE</span><h2>How it works</h2>
+      <div class="step-grid">
+        <article><b>01</b><span>◷</span><h3>Pick a time</h3><p>Choose an available appointment slot that fits your day.</p></article>
+        <article><b>02</b><span>✓</span><h3>Confirm & pay</h3><p>Share your details and complete a secure online payment.</p></article>
+        <article><b>03</b><span>▣</span><h3>Join your call</h3><p>Open the Zoom or Skype link sent to your inbox.</p></article>
+      </div>
+    </section>
+
+    <section class="faq shell" id="faq">
+      <span class="kicker">COMMON QUESTIONS</span><h2>Everything you need to know</h2>
+      <details><summary>What happens after I book?</summary><p>You and the doctor receive a confirmation. After payment, your secure meeting link is sent by email.</p></details>
+      <details><summary>Can I reschedule my appointment?</summary><p>Yes. Use the link in your confirmation email up to four hours before the appointment.</p></details>
+      <details><summary>Is my consultation private?</summary><p>Yes. Your information is handled securely and is only shared with your doctor.</p></details>
+    </section>
+  </main>
+
+  <footer><div class="brand"><span class="brand-mark">+</span><span>Care<span>Connect</span></span></div><p>Thoughtful healthcare, one conversation at a time.</p><small>© 2026 CareConnect. Demo website.</small></footer>
+
+  <dialog id="bookingDialog" class="modal">
+    <button class="modal-close" data-close aria-label="Close">×</button>
+    <form id="patientForm">
+      <span class="kicker">ALMOST THERE</span><h2>Your details</h2><p>We’ll use these to send your confirmation and meeting link.</p>
+      <label>Full name<input required name="name" placeholder="e.g. Aisha Khan"></label>
+      <label>Email address<input required type="email" name="email" placeholder="you@example.com"></label>
+      <label>Phone number<input required type="tel" name="phone" placeholder="+91 98765 43210"></label>
+      <label>Reason for consultation<textarea required name="reason" placeholder="Briefly describe how we can help"></textarea></label>
+      <button class="button button-full" id="paymentButton" type="submit">Proceed to payment · ₹800</button>
+      <small class="secure-note">You won’t be charged in this demo</small>
+    </form>
+  </dialog>
+
+  <dialog id="successDialog" class="modal success-modal">
+    <div class="success-icon">✓</div><h2>Appointment confirmed!</h2>
+    <p id="successText"></p>
+    <div class="meeting-box"><span>Your meeting</span><strong id="meetingPlatform">Zoom</strong><button id="copyLink">Copy meeting link</button></div>
+    <p class="notification-copy">✉ Confirmation notifications have been sent to both patient and doctor.</p>
+    <button class="button button-full" data-close>Done</button>
+  </dialog>
+
+  <dialog id="loginDialog" class="modal">
+    <button class="modal-close" data-close aria-label="Close">×</button>
+    <form id="loginForm"><span class="kicker">DOCTOR PORTAL</span><h2>Welcome back</h2><p>Manage availability and upcoming consultations.</p><label>Email address<input required type="email" name="email" autocomplete="email" placeholder="doctor@example.com"></label><label>Password<input required type="password" name="password" autocomplete="current-password" minlength="8" placeholder="Your password"></label><p class="form-status" id="loginStatus" role="status"></p><button class="button button-full" type="submit">Sign in</button><button class="forgot-button" id="forgotPassword" type="button">Forgot password?</button><small class="secure-note" id="authModeNote">Secure doctor access</small></form>
+  </dialog>
+
+  <dialog id="resetPasswordDialog" class="modal">
+    <form id="resetPasswordForm"><span class="kicker">SECURE ACCOUNT</span><h2>Choose a new password</h2><p>Use at least eight characters and avoid passwords used elsewhere.</p><label>New password<input required name="password" type="password" minlength="8" autocomplete="new-password"></label><label>Confirm password<input required name="confirmation" type="password" minlength="8" autocomplete="new-password"></label><p class="form-status" id="resetPasswordStatus" role="status"></p><button class="button button-full" type="submit">Update password</button></form>
+  </dialog>
+
+  <dialog id="profileDialog" class="modal profile-modal">
+    <form id="profileForm">
+      <span class="kicker">YOUR PROFILE</span><h2>Tell patients about you</h2><p>This information appears across your consultation website. You can update it later.</p>
+      <div class="form-grid">
+        <label>Display name<input required name="name" value="Dr. Zarka" placeholder="Dr. Zarka"></label>
+        <label>Specialty<input required name="specialty" placeholder="e.g. General Physician"></label>
+        <label>Qualifications<input required name="qualifications" placeholder="e.g. MBBS, MD"></label>
+        <label>Experience (years)<input required min="0" type="number" name="experience" placeholder="e.g. 8"></label>
+        <label>Consultation fee (₹)<input required min="0" type="number" name="fee" value="800"></label>
+        <label>Professional email<input required type="email" name="email" placeholder="doctor@example.com"></label>
+      </div>
+      <label>About you<textarea required name="bio" placeholder="Share your approach to patient care, areas of interest, and experience."></textarea></label>
+      <button class="button button-full" type="submit">Save profile</button>
+    </form>
+  </dialog>
+
+  <dialog id="dashboardDialog" class="dashboard-modal">
+    <div class="dashboard-head"><div><span class="kicker">DOCTOR DASHBOARD</span><h2>Good morning, <span id="dashboardDoctorName">Dr. Zarka</span></h2></div><div class="dashboard-actions"><button id="editProfile" class="outline-button">Edit profile</button><button id="doctorLogout" class="logout-button">Log out</button><button class="modal-close" data-close aria-label="Close">×</button></div></div>
+    <div class="dashboard-stats"><div><span>Today’s appointments</span><strong id="appointmentCount">3</strong></div><div><span>Available slots</span><strong id="availableCount">6</strong></div><div><span>This week</span><strong>12</strong></div></div>
+    <div class="availability-manager"><div><h3>Manage regular availability</h3><p>Click a time to make it available or unavailable on your calendar.</p></div><div class="manage-slots" id="manageSlots"></div></div>
+    <div class="custom-slot-manager">
+      <div><h3>Create a custom time slot</h3><p>Add any date, starting time, and consultation length.</p></div>
+      <form id="customSlotForm" class="custom-slot-form"><label>Date<input required id="customDate" name="date" type="date"></label><label>Start time<input required name="time" type="time"></label><label>Duration<select name="duration"><option value="15">15 min</option><option value="30" selected>30 min</option><option value="45">45 min</option><option value="60">60 min</option></select></label><button class="button" type="submit">+ Add slot</button></form>
+      <div id="customSlotsList" class="custom-slots-list"></div>
+    </div>
+    <div class="availability-actions"><span id="availabilitySaveStatus">All changes saved</span><button class="button" id="saveAvailabilityButton" type="button" disabled>Save availability</button></div>
+    <div class="upcoming"><h3>Upcoming consultations</h3><div class="appointment"><span class="appointment-time">4:30<small>PM</small></span><div><strong>Rohan Mehta</strong><small>Follow-up · Zoom</small></div><button>Join call</button></div><div class="appointment"><span class="appointment-time">5:30<small>PM</small></span><div><strong>Priya Nair</strong><small>First visit · Skype</small></div><button>Join call</button></div></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
